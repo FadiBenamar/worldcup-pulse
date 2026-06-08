@@ -1,8 +1,9 @@
+import os
 from google.adk.agents import Agent
 from pymongo import MongoClient
 import random
 
-MONGO_URI = "mongodb+srv://fadibenamar888_db_user:kgQQ63VsRNvJ7crM@cluster0.ae6ke63.mongodb.net/?appName=Cluster0"
+MONGO_URI = os.environ.get("MONGO_URI")
 
 def get_matches_by_city(city: str) -> dict:
     """Get FIFA 2026 matches for a specific city."""
